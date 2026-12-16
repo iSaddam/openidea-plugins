@@ -2,6 +2,6 @@ repository = "https://github.com/iSaddam/OpenIdea-Apipost-Helper"
 suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
 
 [[versions]]
-version = "0.1.2"
-package = "https://github.com/iSaddam/OpenIdea-Apipost-Helper/releases/download/v0.1.2/isaddam.apipost-helper-0.1.2.oiplugin"
-sha256 = "bf6ece54dd6745f628bb32f5e37959d95ee36ad9b37c322e08e45bc25347235a"
+version = "0.1.3"
+package = "https://github.com/iSaddam/OpenIdea-Apipost-Helper/releases/download/v0.1.3/isaddam.apipost-helper-0.1.3.oiplugin"
+sha256 = "5d46132632f4a993dec106ca9909d8ce65ce9113280c7a3bafacbcc32130a2cf"
